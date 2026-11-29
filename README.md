@@ -1511,12 +1511,17 @@ The work list is [docs/PLAN.md](docs/PLAN.md).
   Reporter and the new TX meter. Agreed with Kris (22 November 2026): his
   Freq list for FT8/FT4 and the v1.3.0 version go in now, then a release
   candidate tried on the radio, then the tag. Kris is away for a few days,
-  so Randal does the release once Georgy gives the go-ahead (27 November). Also in 1.3: a fix for the **network CAT** (wfview):
+  so Randal does the release: Georgy gave the go-ahead on 27 November, and
+  on 28 November the Freq list, the version, the signal reports as WSJT-X
+  makes them ([#351](https://github.com/OpenX6100/x6100_gui/pull/351)), JS8's
+  own transmission on the waterfall ([#394](https://github.com/OpenX6100/x6100_gui/pull/394))
+  and the web page's new digital modes (webserver v0.0.6) were merged.
+  **The release candidate is built and on Randal's radio (29 November)**; the
+  tag follows once every app has been tried. Also in 1.3: a fix for the **network CAT** (wfview):
   a wrong login is refused and only the computer that logged in controls
   the radio ([#455](https://github.com/OpenX6100/x6100_gui/pull/455), merged
   23 November).
-  Both passed the radio test on 23 November and go in if they are
-  reviewed before the release candidate: answering a station you pick late
+  Waiting for a review, so in 1.3.1: answering a station you pick late
   in the slot ([#393](https://github.com/OpenX6100/x6100_gui/pull/393)) and
   FT8/FT4/FT2 transmitting on time, on a TX thread of their own
   ([#456](https://github.com/OpenX6100/x6100_gui/pull/456)). XARA stays on
