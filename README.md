@@ -1503,29 +1503,19 @@ The work list is [docs/PLAN.md](docs/PLAN.md).
 - [ ] **This firmware brought up to OpenX6100 v1.2.0** (built, not yet released here):
   Kris SP2KMO's latest Bluetooth and FT8 work, the callsign suffix list
   (/P, /QRP), the Channel List, WeFax and SSTV.
-- [ ] **More apps in OpenX6100 v1.3.0:** Kris's WSPR, PSK31, Olivia, RTTY
+- [x] **More apps in OpenX6100 v1.3.0:** Kris's WSPR, PSK31, Olivia, RTTY
   transmit, FT2 and JTTY (WSJT-X 3.2's new keyboard mode), on APP pages 4
-  and 5, and Hany's WeFax Post Proc. (a neural network that
-  cleans each saved fax, and a full-screen fax view), all merged, and since
-  then Hany's NavTex and DSC, the 3D spectrum, the shared map with PSK
-  Reporter and the new TX meter. Agreed with Kris (22 November 2026): his
-  Freq list for FT8/FT4 and the v1.3.0 version go in now, then a release
-  candidate tried on the radio, then the tag. Kris is away for a few days,
-  so Randal does the release: Georgy gave the go-ahead on 27 November, and
-  on 28 November the Freq list, the version, the signal reports as WSJT-X
-  makes them ([#351](https://github.com/OpenX6100/x6100_gui/pull/351)), JS8's
-  own transmission on the waterfall ([#394](https://github.com/OpenX6100/x6100_gui/pull/394))
-  and the web page's new digital modes (webserver v0.0.6) were merged.
-  **The release candidate is built and on Randal's radio (29 November)**; the
-  tag follows once every app has been tried. Also in 1.3: a fix for the **network CAT** (wfview):
-  a wrong login is refused and only the computer that logged in controls
-  the radio ([#455](https://github.com/OpenX6100/x6100_gui/pull/455), merged
-  23 November).
-  Waiting for a review, so in 1.3.1: answering a station you pick late
-  in the slot ([#393](https://github.com/OpenX6100/x6100_gui/pull/393)) and
-  FT8/FT4/FT2 transmitting on time, on a TX thread of their own
-  ([#456](https://github.com/OpenX6100/x6100_gui/pull/456)). XARA stays on
-  hold.
+  and 5; Hany's WeFax Post Proc. (a neural network that cleans each saved
+  fax, and a full-screen fax view), NavTex and DSC; the 3D spectrum, the
+  shared map with PSK Reporter, the new TX meter, JS8's own transmission
+  on the waterfall, FT8 that decodes more and transmits on time, and a
+  login for the network CAT (wfview). **Released in
+  [OpenX6100 v1.3.0](https://github.com/OpenX6100/x6100_gui/releases/tag/v1.3.0)**
+  on 30 November 2026. XARA stays on hold.
+- [ ] **Hand mic keys** (on Randal's radio to test, 6 December): MODE and FIL
+  do something, and F1/F2 can switch the preamp and the attenuator.
+- [ ] **Kris's spoken commands (OpenVoiceCommand)** and more WSPR (FST4W,
+  receive-only bands) for the next OpenX6100: in the same test image.
 - [ ] **Fixes for the six new apps** from a code review of each: nine
   pull requests ([#335](https://github.com/OpenX6100/x6100_gui/pull/335)
   to [#343](https://github.com/OpenX6100/x6100_gui/pull/343)), among them
