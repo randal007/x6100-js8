@@ -1516,6 +1516,13 @@ The work list is [docs/PLAN.md](docs/PLAN.md).
   do something, and F1/F2 can switch the preamp and the attenuator.
 - [ ] **Kris's spoken commands (OpenVoiceCommand)** and more WSPR (FST4W,
   receive-only bands) for the next OpenX6100: in the same test image.
+- [ ] **Transmitting over the network from wfview and other programs**
+  (Hany 1KO125's
+  [#467](https://github.com/OpenX6100/x6100_gui/pull/467) to
+  [#470](https://github.com/OpenX6100/x6100_gui/pull/470)): the computer's
+  audio on the air instead of the radio's mic, the radio back to receive
+  if the computer drops off, AGC and ATU from the computer, and more.
+  Reviewed, with fixes offered on top (10 December); not on a radio yet.
 - [ ] **Fixes for the six new apps** from a code review of each: nine
   pull requests ([#335](https://github.com/OpenX6100/x6100_gui/pull/335)
   to [#343](https://github.com/OpenX6100/x6100_gui/pull/343)), among them

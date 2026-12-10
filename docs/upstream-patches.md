@@ -95,7 +95,7 @@ in our repo).
 
 Not yet a PR: `js8-tx-waterfall` (JS8 TX rows, waits for a radio test). `ft8-contest-messages` is the old source of #369-371: delete after they merge. Follow-ups pushed to open PRs on 11-08: #349 fsync (5a750b94), #351 comment and `__thread snr_noise` (7f7980d0, bd21e521).
 
-**2026-12-10 (Hany's CAT PRs):** Hany opened #467 (network TX: modem + release), #468 (6-byte CI-V frames over the network), #469 (AGC 16 12, ATU 1C 01), #470 (0x7E vendor commands) on 12-07. Reviewed by us 12-08; fixes on top of each of his heads pushed as OpenX6100 branches `hany-467-fixes` .. `hany-470-fixes` (unit tests pass, all four merge together); comments posted by VE7NHW 12-10. Biggest: wfview got no TX audio (txsample 0 in the capabilities). Kris's Buildroot #13 (OpenVoiceCommand) merged by Kris 12-07.
+**2026-12-10 (Hany's CAT PRs):** Hany opened #467 (network TX: modem + release), #468 (6-byte CI-V frames over the network), #469 (AGC 16 12, ATU 1C 01), #470 (0x7E vendor commands) on 12-07. Reviewed by us 12-08; fixes on top of each of his heads pushed as OpenX6100 branches `hany-467-fixes` .. `hany-470-fixes` (unit tests pass, all four merge together); comments posted by VE7NHW 12-10. Biggest: wfview got no TX audio (txsample 0 in the capabilities). Kris's Buildroot #13 (OpenVoiceCommand) merged by Kris 12-07. OpenVoiceCommand #4 (Kris, 0.3.0) reviewed, comment posted 12-10 (the Buildroot bump must come with the GUI side). Our 12-06 comments on Kris's #463, #464, #466 posted 12-10.
 
 ## XARA (2026-11-06): drafts, experimental
 
