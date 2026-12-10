@@ -95,6 +95,8 @@ in our repo).
 
 Not yet a PR: `js8-tx-waterfall` (JS8 TX rows, waits for a radio test). `ft8-contest-messages` is the old source of #369-371: delete after they merge. Follow-ups pushed to open PRs on 11-08: #349 fsync (5a750b94), #351 comment and `__thread snr_noise` (7f7980d0, bd21e521).
 
+**2026-12-10 (Hany's CAT PRs):** Hany opened #467 (network TX: modem + release), #468 (6-byte CI-V frames over the network), #469 (AGC 16 12, ATU 1C 01), #470 (0x7E vendor commands) on 12-07. Reviewed by us 12-08; fixes on top of each of his heads pushed as OpenX6100 branches `hany-467-fixes` .. `hany-470-fixes` (unit tests pass, all four merge together); comments posted by VE7NHW 12-10. Biggest: wfview got no TX audio (txsample 0 in the capabilities). Kris's Buildroot #13 (OpenVoiceCommand) merged by Kris 12-07.
+
 ## XARA (2026-11-06): drafts, experimental
 
 **Frozen 2026-11-09 (VE7NHW):** x0rro discontinued xara on 11-08; #345 and Buildroot#10 stay out of OpenX6100 until we know why (docs/PLAN.md).
