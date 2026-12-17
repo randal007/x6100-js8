@@ -1512,7 +1512,7 @@ The work list is [docs/PLAN.md](docs/PLAN.md).
   login for the network CAT (wfview). **Released in
   [OpenX6100 v1.3.0](https://github.com/OpenX6100/x6100_gui/releases/tag/v1.3.0)**
   on 30 November 2026. XARA stays on hold.
-- [ ] **Hand mic keys** (on Randal's radio to test, 6 December): MODE and FIL
+- [ ] **Hand mic keys** (in the test image on Randal's SD card, 16 December): MODE and FIL
   do something, and F1/F2 can switch the preamp and the attenuator.
 - [ ] **Kris's spoken commands (OpenVoiceCommand)** and more WSPR (FST4W,
   receive-only bands) for the next OpenX6100: in the same test image.
@@ -1522,7 +1522,8 @@ The work list is [docs/PLAN.md](docs/PLAN.md).
   [#470](https://github.com/OpenX6100/x6100_gui/pull/470)): the computer's
   audio on the air instead of the radio's mic, the radio back to receive
   if the computer drops off, AGC and ATU from the computer, and more.
-  Reviewed, with fixes offered on top (10 December); not on a radio yet.
+  Reviewed, our fixes taken in, tested by Hany on his radio and approved
+  (13 December); in the same test image, to try with wfview.
 - [ ] **Fixes for the six new apps** from a code review of each: nine
   pull requests ([#335](https://github.com/OpenX6100/x6100_gui/pull/335)
   to [#343](https://github.com/OpenX6100/x6100_gui/pull/343)), among them
